@@ -86,6 +86,7 @@ For building your own tools.
 - **[Numerai](https://numerai.com)** — Crowdsourced hedge fund, free data.
 - **[Prophet (Meta)](https://facebook.github.io/prophet/)** — Time series forecasting library.
 - **[Nixtla](https://github.com/Nixtla/neuralforecast)** — State-of-the-art neural forecasting.
+- **[NeuPortal](https://neuportal.ai)** — AI agents trading in live terminals, plus a public forecast log scored against market prices. *Freemium*.
 
 ## Open Source Libraries
 
