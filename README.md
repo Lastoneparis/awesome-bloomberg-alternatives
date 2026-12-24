@@ -45,9 +45,10 @@ For building your own tools.
 ## Screeners & Scanners
 
 - **[Finviz Screener](https://finviz.com/screener.ashx)** — The classic US equity screener.
-- **[TradingView Screener](https://www.tradingview.com/screener/)** — Customizable across global markets.
-- **[Swiss-Quant Screener](https://swiss-quant.ch)** — Free realtime screener with AI signals.
 - **[StockTwits](https://stocktwits.com)** — Sentiment + social screener.
+- **[Swiss-Quant Screener](https://swiss-quant.ch)** — Free realtime screener with AI signals.
+- **[TraderSight](https://www.tradersight.com/)** — End-of-day U.S. stock and ETF screener for reviewing swing setups. *Freemium*.
+- **[TradingView Screener](https://www.tradingview.com/screener/)** — Customizable across global markets.
 
 ## Economic Data
 
