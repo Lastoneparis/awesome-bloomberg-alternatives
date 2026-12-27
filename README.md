@@ -37,6 +37,7 @@ For building your own tools.
 - **[Alpha Vantage](https://www.alphavantage.co)** — Stocks, forex, crypto, indicators. 25 requests/day free.
 - **[Polygon.io](https://polygon.io)** — Institutional-grade equity data. Free tier limited.
 - **[Finnhub](https://finnhub.io)** — Real-time stock quotes, news, fundamentals. 60 calls/min free.
+- **[GEX Levels](https://gex-levels.com/api/docs)** — Options-derived gamma by strike and projected NQ and ES levels for private research. *Paid*.
 - **[Twelve Data](https://twelvedata.com)** — Global market data across asset classes.
 - **[Yahoo Finance API](https://github.com/ranaroussi/yfinance)** (unofficial) — Python library, widely used.
 - **[IEX Cloud](https://iexcloud.io)** — US equity data, cost-effective.
