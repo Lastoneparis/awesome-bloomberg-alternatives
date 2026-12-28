@@ -9,6 +9,7 @@ The [Bloomberg Terminal](https://www.bloomberg.com/professional/products/bloombe
 - [Full Terminals](#full-terminals)
 - [Market Data APIs](#market-data-apis)
 - [Screeners & Scanners](#screeners--scanners)
+- [Charting & Order Flow](#charting--order-flow)
 - [Economic Data](#economic-data)
 - [SEC Filings & Insider Tracking](#sec-filings--insider-tracking)
 - [On-Chain & Crypto Analytics](#on-chain--crypto-analytics)
@@ -24,6 +25,8 @@ The [Bloomberg Terminal](https://www.bloomberg.com/professional/products/bloombe
 All-in-one alternatives that try to replicate the Bloomberg Terminal experience.
 
 - **[Swiss-Quant](https://swiss-quant.ch)** — Free financial terminal from Switzerland. AI forecasts for crypto/equity/forex/commodities, SEC insider tracker, on-chain analytics, economic calendar. No signup. *Free*.
+- **[Quant View](https://swiss-quant.ch/quantview)** — Free web charts with order flow (footprint, volume profile, VWAP) across 67 crypto exchanges plus stocks, ETFs, FX and commodities. 250+ indicators and an in-browser backtester. No signup. *Free*.
+- **[Swiss-Quant Desk](https://swiss-quant.ch/desk)** — Trading desk / execution terminal: live charts, order flow, alerts and multi-venue order management. *Freemium*.
 - **[Koyfin](https://www.koyfin.com)** — Institutional-grade charting, fundamentals, news, macro data. Generous free tier. *Freemium*.
 - **[TradingView](https://www.tradingview.com)** — The charting standard. Screeners, community scripts (Pine Script), alerts. *Freemium*.
 - **[TIKR](https://www.tikr.com)** — Equity research platform with 10y+ financial data for 50k+ stocks globally. *Freemium*.
@@ -48,6 +51,16 @@ For building your own tools.
 - **[TradingView Screener](https://www.tradingview.com/screener/)** — Customizable across global markets.
 - **[Swiss-Quant Screener](https://swiss-quant.ch)** — Free realtime screener with AI signals.
 - **[StockTwits](https://stocktwits.com)** — Sentiment + social screener.
+
+## Charting & Order Flow
+
+Depth-of-market, footprint and volume-profile tools — the order-flow side of a terminal.
+
+- **[Quant View](https://swiss-quant.ch/quantview)** — Free, no-signup web charts: footprint, volume profile, VWAP, 250+ indicators and a backtester, across crypto, stocks, ETFs and FX. *Free*.
+- **[OrderflowMath](https://orderflowmath.com)** — Order-flow indicators for NinjaTrader 8 with every formula published (footprint, volume profile, VWAP, imbalances). Free web charts; paid desktop build. *Freemium*.
+- **[Bookmap](https://bookmap.com)** — Real-time heatmap of resting liquidity and order flow. *Freemium*.
+- **[ATAS](https://atas.net)** — Footprint and order-flow platform for futures and crypto. *Paid*.
+- **[Jigsaw Trading](https://www.jigsawtrading.com)** — Reconstructed DOM and order-flow execution tools. *Paid*.
 
 ## Economic Data
 
