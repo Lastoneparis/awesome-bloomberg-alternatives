@@ -65,6 +65,7 @@ Depth-of-market, footprint and volume-profile tools — the order-flow side of a
 ## Economic Data
 
 - **[FRED](https://fred.stlouisfed.org)** — Federal Reserve Economic Data. 800k+ series, free API.
+- **[MacroDial](https://macrodial.org/)** — Dashboard for U.S. macroeconomic conditions, with traceable public indicators for research. *Free.*
 - **[World Bank Open Data](https://data.worldbank.org)** — Country-level macro indicators.
 - **[OECD Data](https://data.oecd.org)** — Economic statistics for OECD members.
 - **[Trading Economics](https://tradingeconomics.com)** — Economic calendar + indicators.
