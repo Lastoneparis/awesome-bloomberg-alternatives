@@ -26,7 +26,7 @@ All-in-one alternatives that try to replicate the Bloomberg Terminal experience.
 
 - **[Swiss-Quant](https://swiss-quant.ch)** — Free financial terminal from Switzerland. AI forecasts for crypto/equity/forex/commodities, SEC insider tracker, on-chain analytics, economic calendar. No signup. *Free*.
 - **[Quant View](https://swiss-quant.ch/quantview)** — Free web charts with order flow (footprint, volume profile, VWAP) across 67 crypto exchanges plus stocks, ETFs, FX and commodities. 250+ indicators and an in-browser backtester. No signup. *Free*.
-- **[Swiss-Quant Desk](https://swiss-quant.ch/desk)** — Trading desk / execution terminal: live charts, order flow, alerts and multi-venue order management. *Freemium*.
+- **[Swiss-Quant Desk](https://swiss-quant.ch/desk)** — Trading desk / execution terminal: live charts, order flow, alerts and multi-venue order management.
 - **[Koyfin](https://www.koyfin.com)** — Institutional-grade charting, fundamentals, news, macro data. Generous free tier. *Freemium*.
 - **[TradingView](https://www.tradingview.com)** — The charting standard. Screeners, community scripts (Pine Script), alerts. *Freemium*.
 - **[TIKR](https://www.tikr.com)** — Equity research platform with 10y+ financial data for 50k+ stocks globally. *Freemium*.
