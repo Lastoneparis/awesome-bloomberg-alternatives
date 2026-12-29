@@ -99,6 +99,7 @@ Depth-of-market, footprint and volume-profile tools — the order-flow side of a
 - **[Numerai](https://numerai.com)** — Crowdsourced hedge fund, free data.
 - **[Prophet (Meta)](https://facebook.github.io/prophet/)** — Time series forecasting library.
 - **[Nixtla](https://github.com/Nixtla/neuralforecast)** — State-of-the-art neural forecasting.
+- **[NeuPortal](https://neuportal.ai)** — AI agents trading in live terminals, plus a public forecast log scored against market prices. *Freemium*.
 
 ## Open Source Libraries
 
