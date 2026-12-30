@@ -38,6 +38,7 @@ All-in-one alternatives that try to replicate the Bloomberg Terminal experience.
 For building your own tools.
 
 - **[Alpha Vantage](https://www.alphavantage.co)** — Stocks, forex, crypto, indicators. 25 requests/day free.
+- **[DataPorium](https://dataporium.tech)** — US stock, company financials, SEC filings, economic and housing data on a free website, with a paid REST API and MCP server. *Freemium*.
 - **[Polygon.io](https://polygon.io)** — Institutional-grade equity data. Free tier limited.
 - **[Finnhub](https://finnhub.io)** — Real-time stock quotes, news, fundamentals. 60 calls/min free.
 - **[Twelve Data](https://twelvedata.com)** — Global market data across asset classes.
