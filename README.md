@@ -51,6 +51,7 @@ For building your own tools.
 - **[TradingView Screener](https://www.tradingview.com/screener/)** — Customizable across global markets.
 - **[Swiss-Quant Screener](https://swiss-quant.ch)** — Free realtime screener with AI signals.
 - **[StockTwits](https://stocktwits.com)** — Sentiment + social screener.
+- **[ValuEdge](https://valuedge.app)** — MCP fair value screening, dividends and portfolio tools. Public free tier. *Freemium*.
 
 ## Charting & Order Flow
 
