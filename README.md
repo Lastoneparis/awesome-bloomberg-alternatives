@@ -37,6 +37,7 @@ All-in-one alternatives that try to replicate the Bloomberg Terminal experience.
 
 For building your own tools.
 
+- **[aikstockdata](https://aikstockdata.com)** — Free Korean equity data: prior-day settled closes for KOSPI, KOSDAQ and KONEX stocks (2,780), DART disclosures with exact filing times, JSON/CSV, OpenAPI and a 12-tool remote MCP server. No API key or signup. *Free*.
 - **[Alpha Vantage](https://www.alphavantage.co)** — Stocks, forex, crypto, indicators. 25 requests/day free.
 - **[Polygon.io](https://polygon.io)** — Institutional-grade equity data. Free tier limited.
 - **[Finnhub](https://finnhub.io)** — Real-time stock quotes, news, fundamentals. 60 calls/min free.
