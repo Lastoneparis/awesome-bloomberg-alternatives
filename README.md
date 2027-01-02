@@ -95,7 +95,6 @@ Depth-of-market, footprint and volume-profile tools — the order-flow side of a
 - **[Marketaux](https://www.marketaux.com)** — Financial news API, free tier.
 - **[Mooncatcher Wire](https://www.mooncatcherwire.com)** — Live crypto news wire ranked by market impact, with a daily blog, Signals, and a free read-only remote MCP server (15 tools, no API key) at https://www.mooncatcherwire.com/mcp. *Free*.
 
-
 ## Forecasting & AI
 
 - **[Swiss-Quant AI Forecasts](https://swiss-quant.ch)** — Daily forecasts across asset classes.
