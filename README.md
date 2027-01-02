@@ -61,6 +61,7 @@ Depth-of-market, footprint and volume-profile tools — the order-flow side of a
 - **[Bookmap](https://bookmap.com)** — Real-time heatmap of resting liquidity and order flow. *Freemium*.
 - **[ATAS](https://atas.net)** — Footprint and order-flow platform for futures and crypto. *Paid*.
 - **[Jigsaw Trading](https://www.jigsawtrading.com)** — Reconstructed DOM and order-flow execution tools. *Paid*.
+- **[Sidechair Trading](https://sidechair.trading/)** — Browser charts that run Pine Script, with backtests, bar replay, footprint, delta and CVD. *Freemium*.
 
 ## Economic Data
 
